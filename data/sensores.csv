@@ -1,0 +1,4 @@
+id_sensor,tipo_sensor,marca,modelo
+101,humedad,AgroTech,HT-01
+102,temperatura,AgroTech,TP-03
+103,nutrientes,SoilSense,NS-05

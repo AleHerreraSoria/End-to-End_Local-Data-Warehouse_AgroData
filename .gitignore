@@ -1,0 +1,18 @@
+# Bases de datos DuckDB
+*.db
+*.db.wal
+*.db.tmp
+
+# Python (por si empezás a meter scripts de automatización)
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Carpetas de configuración de IDE
+.vscode/
+
+# Datos (Opcional)
+# Los CSVs no son muy pesados, decidí "no ignorarlos".
+# data/*.csv
